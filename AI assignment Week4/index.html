@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+          <div id="previous" class="previous"></div>
+          <div id="current" class="current">0</div>
+        </div>
+      
+        <div class="buttons">
+          <button class="btn function" onclick="clearDisplay()">C</button>
+          <button class="btn function" onclick="appendValue('(')">(</button>
+          <button class="btn function" onclick="appendValue(')')">)</button>
+          <button class="btn operator" onclick="appendValue('/')">÷</button>
+      
+          <button class="btn function" onclick="appendFunction('Math.sin(')">sin</button>
+          <button class="btn function" onclick="appendFunction('Math.cos(')">cos</button>
+          <button class="btn function" onclick="appendFunction('Math.tan(')">tan</button>
+          <button class="btn operator" onclick="appendValue('*')">×</button>
+      
+          <button class="btn function" onclick="appendFunction('Math.log10(')">log</button>
+          <button class="btn function" onclick="appendFunction('Math.log(')">ln</button>
+          <button class="btn function" onclick="appendFunction('Math.sqrt(')">√</button>
+          <button class="btn operator" onclick="appendValue('-')">−</button>
+      
+          <button class="btn" onclick="appendValue('7')">7</button>
+          <button class="btn" onclick="appendValue('8')">8</button>
+          <button class="btn" onclick="appendValue('9')">9</button>
+          <button class="btn operator" onclick="appendValue('+')">+</button>
+      
+          <button class="btn" onclick="appendValue('4')">4</button>
+          <button class="btn" onclick="appendValue('5')">5</button>
+          <button class="btn" onclick="appendValue('6')">6</button>
+          <button class="btn function" onclick="square()">x²</button>
+      
+          <button class="btn" onclick="appendValue('1')">1</button>
+          <button class="btn" onclick="appendValue('2')">2</button>
+          <button class="btn" onclick="appendValue('3')">3</button>
+          <button class="btn function" onclick="appendValue(Math.PI)">π</button>
+      
+          <button class="btn" onclick="appendValue('0')">0</button>
+          <button class="btn" onclick="appendValue('.')">.</button>
+          <button class="btn equals" onclick="calculate()">=</button>
+        </div>
+      </div>
+</body>
+</html>
